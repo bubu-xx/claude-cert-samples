@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "support-desk": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["mcp/ticket_server.py"]
+    }
+  }
+}
